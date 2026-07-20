@@ -1,0 +1,21 @@
+{
+  "analysis_retinal_diameter": 1024,
+  "clahe_clip_limit": 3.0,
+  "clahe_grid_size": 8,
+  "frangi_sigma_min": 1,
+  "frangi_sigma_max": 5,
+  "frangi_threshold": 0.01,
+  "vessel_min_component_area": 50,
+  "vessel_min_component_extent": 5,
+  "candidate_samples": 5000,
+  "rotation_degrees": 15.0,
+  "scale_min": 0.9,
+  "scale_max": 1.1,
+  "max_donor_reuse": 3,
+  "pilot_count": 100,
+  "seed": 20260720,
+  "blend": "alpha",
+  "placement": "contextual",
+  "color_match": true,
+  "mask_support": "dilate1"
+}
